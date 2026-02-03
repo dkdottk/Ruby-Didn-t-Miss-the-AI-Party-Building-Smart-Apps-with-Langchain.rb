@@ -1,0 +1,17 @@
+.env
+.env.local
+*.pem
+demo/.bundle/
+demo/vendor/bundle/
+demo/*.gem
+demo/*.gem.lock
+*.rbc
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+*.swo
+*~
+*.log
+log/
+node_modules/
